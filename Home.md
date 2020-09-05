@@ -29,14 +29,16 @@ They are different types of algorithms .They are
 
 1.Logistic Regression
 
-2.KNN-K Nearest Neighbor
+2. KNN-K Nearest Neighbor
+
+3.Naive Bayes 
 
 ## 2.Unsupervised Learning
 In this learning we does not have labels to our data.we make clusters from the data
 
 There are different types of Unsupervised learning algorithms. They are
 
-1.K_means
+1.K_means Clustering
 
 ## 3.Reinforcement Learning
 In this Learning we  
