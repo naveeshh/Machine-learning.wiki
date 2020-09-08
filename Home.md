@@ -64,4 +64,6 @@ There are different types of Unsupervised learning algorithms. They are
 ## 3.Reinforcement Learning
 
 In this Learning machine will learn from environment and predict the answers  
+
+eg:Chess
                                                                 
